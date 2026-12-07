@@ -296,3 +296,5 @@ require (
 )
 
 tool github.com/golangci/golangci-lint/v2/cmd/golangci-lint
+
+replace github.com/GoogleCloudPlatform/k8s-cloud-provider => github.com/08volt/k8s-cloud-provider v0.0.0-20261207114153-7e89dc112704

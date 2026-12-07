@@ -130,7 +130,7 @@ github.com/GoogleCloudPlatform/gke-networking-api/client/nodetopology/informers/
 github.com/GoogleCloudPlatform/gke-networking-api/client/nodetopology/informers/externalversions/nodetopology
 github.com/GoogleCloudPlatform/gke-networking-api/client/nodetopology/informers/externalversions/nodetopology/v1
 github.com/GoogleCloudPlatform/gke-networking-api/client/nodetopology/listers/nodetopology/v1
-# github.com/GoogleCloudPlatform/k8s-cloud-provider v1.35.0
+# github.com/GoogleCloudPlatform/k8s-cloud-provider v1.35.0 => github.com/08volt/k8s-cloud-provider v0.0.0-20261207114153-7e89dc112704
 ## explicit; go 1.26
 github.com/GoogleCloudPlatform/k8s-cloud-provider/pkg/cloud
 github.com/GoogleCloudPlatform/k8s-cloud-provider/pkg/cloud/filter
@@ -2367,3 +2367,4 @@ sigs.k8s.io/structured-merge-diff/v6/value
 # sigs.k8s.io/yaml v1.6.0
 ## explicit; go 1.22
 sigs.k8s.io/yaml
+# github.com/GoogleCloudPlatform/k8s-cloud-provider => github.com/08volt/k8s-cloud-provider v0.0.0-20261207114153-7e89dc112704
